@@ -1,0 +1,11 @@
+{
+    "name": "Shaminator.AlternativeInputSystem.Tests",
+    "references": [
+        "Shaminator.AlternativeInputSystem"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

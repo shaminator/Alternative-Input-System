@@ -1,0 +1,14 @@
+{
+    "name": "Shaminator.AlternativeInputSystem.Editor.Tests",
+    "references": [
+        "Shaminator.AlternativeInputSystem.Editor",
+        "Shaminator.AlternativeInputSystem"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
