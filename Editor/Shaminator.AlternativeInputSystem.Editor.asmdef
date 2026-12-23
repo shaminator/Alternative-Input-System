@@ -1,10 +1,11 @@
 {
     "name": "Shaminator.AlternativeInputSystem.Editor",
     "references": [
-      "Shaminator.AlternativeInputSystem"
+        "Shaminator.AlternativeInputSystem"
     ],
     "includePlatforms": [
         "Editor"
     ],
-    "excludePlatforms": []
+    "excludePlatforms": [],
+    "rootNamespace": "Shaminator.AlternativeInputSystem"
 }

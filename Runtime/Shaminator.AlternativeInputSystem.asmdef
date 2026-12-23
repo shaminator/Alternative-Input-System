@@ -1,6 +1,16 @@
 {
     "name": "Shaminator.AlternativeInputSystem",
-    "references": [],
+    "rootNamespace": "Shaminator.AlternativeInputSystem",
+    "references": [
+        "Unity.InputSystem"
+    ],
     "includePlatforms": [],
-    "excludePlatforms": []
+    "excludePlatforms": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "ALT_INPUT_HAS_INPUT_SYSTEM"
+        }
+    ]
 }

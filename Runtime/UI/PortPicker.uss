@@ -1,0 +1,102 @@
+/* Port Picker. To use your own font, add -unity-font-definition to .ui_heading */
+
+.port_picker {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #262627;
+    min-width: 300px;
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 15px;
+    padding: 8px 12px;
+    flex-direction: column;
+}
+
+.top_bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    cursor: link;
+}
+
+.ui_heading {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+.circle_icon {
+    width: 10px;
+    height: 10px;
+    margin-left: 12px;
+    border-radius: 9999px;
+    background-color: #FF5030;
+}
+
+.circle_icon--disconnected { background-color: #FF5030; }
+.circle_icon--waiting { background-color: #F2B33D; }
+.circle_icon--connected { background-color: #3FCF6E; }
+
+.body {
+    margin-top: 8px;
+}
+
+.body--hidden {
+    display: none;
+}
+
+.detail {
+    color: #B9B9BB;
+    font-size: 12px;
+    white-space: normal;
+    margin: 0 0 6px 0;
+    padding: 0;
+}
+
+.port_list {
+    max-height: 220px;
+}
+
+.port_button,
+.small_button {
+    background-color: #3A3A3C;
+    color: white;
+    border-width: 0;
+    border-radius: 8px;
+    margin: 2px 0;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+.port_button {
+    -unity-text-align: middle-left;
+}
+
+.port_button:hover,
+.small_button:hover {
+    background-color: #4A4A4D;
+}
+
+.port_button--current,
+.port_button--current:hover {
+    background-color: #FF5030;
+}
+
+.button_row {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 6px;
+}
+
+.small_button {
+    margin-left: 6px;
+}
+
+.hint {
+    color: #7D7D80;
+    font-size: 11px;
+    margin: 4px 0 0 0;
+    padding: 0;
+}

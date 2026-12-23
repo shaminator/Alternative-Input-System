@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="InputOverlay.uss" />
+    <ui:VisualElement name="InputOverlay" class="input_overlay">
+        <ui:VisualElement name="Top" class="overlay_top">
+            <ui:Label name="Title" text="Manager" class="overlay_heading" />
+            <ui:Label name="Rate" text="not started" class="overlay_rate" />
+        </ui:VisualElement>
+        <ui:Label name="Empty" text="No inputs yet. Add inputs under the Manager, then press Play." class="overlay_empty" />
+        <ui:VisualElement name="Rows" class="overlay_rows" />
+        <ui:Label name="Hint" text="Press F2 to show or hide" class="overlay_hint" />
+    </ui:VisualElement>
+</ui:UXML>

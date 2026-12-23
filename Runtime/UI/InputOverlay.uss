@@ -1,0 +1,116 @@
+/* Input Overlay: same look as the Port Picker, in the bottom-left corner */
+
+.input_overlay {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(38, 38, 39, 0.92);
+    min-width: 360px;
+    max-width: 60%;
+    max-height: 70%;
+    border-radius: 15px;
+    padding: 8px 12px;
+    flex-direction: column;
+}
+
+.overlay_top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.overlay_heading {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay_rate {
+    color: #B9B9BB;
+    font-size: 11px;
+    margin: 0 0 0 12px;
+    padding: 0;
+}
+
+.overlay_empty {
+    color: #B9B9BB;
+    font-size: 12px;
+    white-space: normal;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay_row {
+    flex-direction: row;
+    align-items: center;
+    margin: 2px 0;
+}
+
+.overlay_index {
+    color: #7D7D80;
+    font-size: 12px;
+    width: 22px;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay_name {
+    color: white;
+    font-size: 12px;
+    width: 110px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0 8px 0 0;
+    padding: 0;
+}
+
+.overlay_bar {
+    flex-grow: 1;
+    min-width: 100px;
+    height: 8px;
+    border-radius: 4px;
+    background-color: #3A3A3C;
+    overflow: hidden;
+}
+
+.overlay_fill {
+    height: 100%;
+    width: 0;
+    border-radius: 4px;
+    background-color: #FF5030;
+}
+
+.overlay_row--binary .overlay_fill {
+    background-color: #F2B33D;
+}
+
+.overlay_row--on .overlay_name {
+    color: #F2B33D;
+}
+
+.overlay_raw,
+.overlay_value {
+    color: #B9B9BB;
+    font-size: 12px;
+    -unity-text-align: middle-right;
+    margin: 0 0 0 8px;
+    padding: 0;
+}
+
+.overlay_raw {
+    width: 48px;
+}
+
+.overlay_value {
+    color: white;
+    width: 36px;
+}
+
+.overlay_hint {
+    color: #7D7D80;
+    font-size: 11px;
+    margin: 6px 0 0 0;
+    padding: 0;
+}

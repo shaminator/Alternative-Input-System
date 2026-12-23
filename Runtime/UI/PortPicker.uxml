@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="PortPicker.uss" />
+    <ui:VisualElement name="PortPicker" class="port_picker">
+        <ui:VisualElement name="Top" class="top_bar">
+            <ui:Label name="Status" text="Controller not connected" class="ui_heading" />
+            <ui:VisualElement name="Light" class="circle_icon circle_icon--disconnected" />
+        </ui:VisualElement>
+        <ui:VisualElement name="Body" class="body">
+            <ui:Label name="Detail" text="Pick the board's port below." class="detail" />
+            <ui:ScrollView name="Ports" class="port_list" />
+            <ui:Label name="Empty" text="No ports found. Plug the board in and press Refresh." class="detail" />
+            <ui:VisualElement name="Buttons" class="button_row">
+                <ui:Button name="Refresh" text="Refresh" class="small_button" />
+                <ui:Button name="Close" text="Close" class="small_button" />
+            </ui:VisualElement>
+            <ui:Label name="Hint" text="Press F1 to show or hide" class="hint" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
